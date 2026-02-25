@@ -1,0 +1,11 @@
+body {
+  background-color: #0d1b2a;
+  color: white;
+}
+.task.passed {
+  border: 2px solid #dc3545 !important;
+}
+textarea {
+  resize: vertical;
+}
+
